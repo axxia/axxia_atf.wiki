@@ -1,5 +1,40 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.1
+
+* Updated to the latest ARM Trusted Firmware (commit 84091c4).
+
+## 1.1.1.18
+
+* DDR Retention support.
+
+## 1.1.1.17
+
+* Support for config ring accesses.
+
+## 1.1.1.16
+
+* Get the last group when making interrupts accessible to Linux
+  (non-secure).
+
+## 1.1.1.15
+
+* Increase the number of clusters -- required for XLF.
+
+## 1.1.1.14
+
+* Clear the OS Lock for Secondary Cores.
+
+## 1.1.1.13
+
+* Add a compile time option to leave the L3 cache in SFONLY.
+* Only issue invalidate cache operations when memory is cacheable.
+* Add coherency bits for the new (3.7) XLF emulation images.
+
+## 1.1.1.12
+
+* Only issue clean and invalidate to cachable memory.
+
 ## 1.1.1.11
 
 * Changes for X9 Multi-Cluster in Simulation.

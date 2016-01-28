@@ -1,10 +1,11 @@
 # Overview
 
-Changes to the ARM Trusted Firware to support Axxia
+  [[Overview|Overview]] ([[pdf|Overview.pdf]])
 
-# Contents
+# Changes
 
-* [[Readme for the public repository.|Readme]]
-  ([[pdf|Readme.pdf]])
-* [[Changes for the public repository.|Changes]]
-  ([[pdf|Changes.pdf]])
+  [[Changes|Changes]] ([[pdf|Changes.pdf]])
+
+# Readme
+
+  [[Readme|Readme]] ([[pdf|Readme.pdf]])
