@@ -24,13 +24,13 @@ $ export ARCH=arm64
 1 Clone the Axxia ARM Trusted Firmware repository.
 
 ```text
-$ git clone https://github.com/lsigithub/arm-trusted-firmware.git
+$ git clone https://github.com/axxia/axxia_atf.git
 ```
 
 2 Checkout the "axxia-dev" branch.
 
 ```text
-$ cd arm-trusted-firmware
+$ cd axxia_atf
 $ git checkout --track -b axxia-dev
 ```
 
