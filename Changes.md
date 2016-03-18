@@ -1,5 +1,14 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.3
+
+* Set the counter frequency for secondary cores.
+
+## atf_84091c4_axxia_1.2
+
+* Instead of setting the counter frequency, use the frequency set by
+  the SPL.
+
 ## atf_84091c4_axxia_1.1
 
 * Updated to the latest ARM Trusted Firmware (commit 84091c4).
