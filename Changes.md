@@ -1,5 +1,18 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.6
+
+* Fix emulation boot problems introduced in 1.5.
+
+## atf_84091c4_axxia_1.5
+
+* Switch from PSCI 'compat' to 'native' mode.
+* Add code to power down cores, caches, and clusters.
+
+## atf_84091c4_axxia_1.4
+
+* Add the DSP clusters to the coherency domain.
+
 ## atf_84091c4_axxia_1.3
 
 * Set the counter frequency for secondary cores.
