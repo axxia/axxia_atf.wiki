@@ -1,5 +1,12 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.7
+
+* Simplify the build options.  The SPL will pass options indicating
+  the target (5600 or 6700), the platform (simulation, emulation, or
+  hardware), and options.
+* Add support to boot without initializing system memory.
+
 ## atf_84091c4_axxia_1.6
 
 * Fix emulation boot problems introduced in 1.5.

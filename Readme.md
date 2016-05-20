@@ -36,14 +36,34 @@ $ git checkout --track -b axxia-dev
 
 3 Build bl31.
 
+Add 'PLAT=axxia USE_COHERENT_MEM=0', and optionally, 'DEBUG=1' to the
+make command line.  If 'DEBUG=1' is added, there will be more output
+on the console, and more assertions done in the code.
+
 ```text
-$ make PLAT=axxia bl31
+$ make PLAT=axxia USE_COHERENT_MEM=0 bl31
 ```
 
-To add debug output to the console, include DEBUG=1.
+or
 
 ```text
-$ make DEBUG=1 PLAT=axxia bl31
+$ make DEBUG=1 PLAT=axxia USE_COHERENT_MEM=0 bl31
+```
+
+Prior to version atf_84091c4_axxia_1.7, build as follows.  Note that
+earlier versions of the ATF will only work with versions of U-Boot up
+to 1.19.
+
+In addition to PLAT=axxia, include the following.
+
+Either AXM5600=1 or AXC6700=1 must be defined.
+
+Either EMULATION=1 or SIMULATION=1 may be defined.
+
+Optionally DEBUG=1 to add console output.
+
+```text
+$ make PLAT=axxia <other defines as described above> bl31
 ```
 
 4 Create an ELF object of the bl31 binary for inclusion in the SPL.
