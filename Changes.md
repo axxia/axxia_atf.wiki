@@ -1,5 +1,9 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.8
+
+* Support the 4th cluster on 5600 hardware.
+
 ## atf_84091c4_axxia_1.7
 
 * Simplify the build options.  The SPL will pass options indicating
