@@ -1,5 +1,10 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.9
+
+* Add the peripheral clock frequency and baud rate to the parameters
+  passed from the SPL.
+
 ## atf_84091c4_axxia_1.8
 
 * Support the 4th cluster on 5600 hardware.
