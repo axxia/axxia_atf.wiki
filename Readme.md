@@ -2,7 +2,8 @@
 
 ## Overview
 
-Note that only bl31 is used by Axxia.  No other targets are supported.
+Note that only the bl31 component is used by Axxia.  No other targets
+are supported.
 
 The cross compilation tools should be in the PATH, CROSS_COMPILE
 should contain the proper prefix, and SYSROOT should point to the
@@ -38,7 +39,7 @@ $ git checkout --track -b axxia-dev
 
 Add 'PLAT=axxia USE_COHERENT_MEM=0', and optionally, 'DEBUG=1' to the
 make command line.  If 'DEBUG=1' is added, there will be more output
-on the console, and more assertions done in the code.
+on the console, and more assertions in the code.
 
 ```text
 $ make PLAT=axxia USE_COHERENT_MEM=0 bl31
@@ -60,7 +61,7 @@ Either AXM5600=1 or AXC6700=1 must be defined.
 
 Either EMULATION=1 or SIMULATION=1 may be defined.
 
-Optionally DEBUG=1 to add console output.
+Optionally, DEBUG=1 can be defined to add console output as above.
 
 ```text
 $ make PLAT=axxia <other defines as described above> bl31

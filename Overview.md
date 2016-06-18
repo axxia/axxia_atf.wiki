@@ -1,6 +1,6 @@
 # Overview
 
-This repository contains the port of ARM Trusted Firmware to Axxia.
+This repository contains the port of ARM Trusted Firmware for Axxia.
 
 ## Branches
 
