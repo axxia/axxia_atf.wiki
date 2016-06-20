@@ -32,7 +32,7 @@ $ git clone https://github.com/axxia/axxia_atf.git
 
 ```text
 $ cd axxia_atf
-$ git checkout --track -b axxia-dev
+$ git checkout --track -b axxia-dev origin/axxia-dev
 ```
 
 3 Build bl31.
