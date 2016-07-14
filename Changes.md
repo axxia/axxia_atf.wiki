@@ -1,5 +1,18 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.12
+
+* DDR retention reset updates.
+
+## atf_84091c4_axxia_1.11
+
+* Use "chip" instead of "system" reset.
+
+## atf_84091c4_axxia_1.10
+
+* Do not use the SFONLY or HAM L3 states.  To flush the L3 cache, use
+  ON->OFF->ON instead of ON->SFONLY->ON.
+
 ## atf_84091c4_axxia_1.9
 
 * Add the peripheral clock frequency and baud rate to the parameters
