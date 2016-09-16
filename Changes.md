@@ -1,5 +1,14 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.14
+
+* Remove debug print statements.
+
+## atf_84091c4_axxia_1.13
+
+* Use the ARM physical timer to trigger DDR retention reset instead of
+  the watchdog.
+
 ## atf_84091c4_axxia_1.12
 
 * DDR retention reset updates.
