@@ -1,5 +1,13 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.16
+
+* Updates to the "Run in Syscache" feature.  Works on 5600 but not 6700.
+
+## atf_84091c4_axxia_1.15
+
+* Support the correct coherency bits on 6700.
+
 ## atf_84091c4_axxia_1.14
 
 * Remove debug print statements.
