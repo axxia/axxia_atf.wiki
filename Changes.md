@@ -1,5 +1,10 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.17
+
+* Add a function to control the DSPs.  For now, this just enables DSP
+  cluster 0.
+
 ## atf_84091c4_axxia_1.16
 
 * Updates to the "Run in Syscache" feature.  Works on 5600 but not 6700.
