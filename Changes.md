@@ -1,5 +1,9 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.18
+
+* Use the correct address for CDC3.
+
 ## atf_84091c4_axxia_1.17
 
 * Add a function to control the DSPs.  For now, this just enables DSP
