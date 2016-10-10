@@ -1,5 +1,10 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.19
+
+* Add support for OEM functions.
+* Support control of DSP clusters on 6700 using OEM functions.
+
 ## atf_84091c4_axxia_1.18
 
 * Use the correct address for CDC3.
