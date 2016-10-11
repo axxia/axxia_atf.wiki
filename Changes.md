@@ -1,5 +1,10 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.20
+
+* Update power control.  CPU off and on work on 5600.
+* Fix error print when controlling DSP clusters on 6700.
+
 ## atf_84091c4_axxia_1.19
 
 * Add support for OEM functions.
