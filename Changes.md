@@ -1,5 +1,13 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.22
+
+* Updates to 5600 power management.
+
+## atf_84091c4_axxia_1.21
+
+* Do not power down the L2 cache during power management.
+
 ## atf_84091c4_axxia_1.20
 
 * Update power control.  CPU off and on work on 5600.
