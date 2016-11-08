@@ -1,5 +1,13 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.23
+
+* Further power management updates.  L2 power control works but is not
+  enabled by default pending investigation of the L2 reset logic.
+* Flush all caches before initiating a DDR retention reset.
+* Add OEM functions to get and set the ACTLR_EL3 and ACTLR_EL2.  This
+  is required for performance testing.
+
 ## atf_84091c4_axxia_1.22
 
 * Updates to 5600 power management.
