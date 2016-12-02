@@ -1,5 +1,14 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.25
+
+* Flush the DSP cluster's L2 cache before disabling the cluster.
+
+## atf_84091c4_axxia_1.24
+
+* Increase the length of the CDC L2CC power down retry loop.  The
+  original length was too short in simulation.
+
 ## atf_84091c4_axxia_1.23
 
 * Further power management updates.  L2 power control works but is not
