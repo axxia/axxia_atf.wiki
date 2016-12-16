@@ -37,18 +37,18 @@ $ git checkout --track -b axxia-dev origin/axxia-dev
 
 3 Build bl31.
 
-Add 'PLAT=axxia USE_COHERENT_MEM=0', and optionally, 'DEBUG=1' to the
-make command line.  If 'DEBUG=1' is added, there will be more output
-on the console, and more assertions in the code.
+Add 'PLAT=axxia USE_COHERENT_MEM=0 CRASH_REPORTING=1', and optionally,
+'DEBUG=1' to the make command line.  If 'DEBUG=1' is added, there will
+be more output on the console, and more assertions in the code.
 
 ```text
-$ make PLAT=axxia USE_COHERENT_MEM=0 bl31
+$ make PLAT=axxia USE_COHERENT_MEM=0 CRASH_REPORTING=1 bl31
 ```
 
 or
 
 ```text
-$ make DEBUG=1 PLAT=axxia USE_COHERENT_MEM=0 bl31
+$ make DEBUG=1 PLAT=axxia USE_COHERENT_MEM=0 CRASH_REPORTING=1 bl31
 ```
 
 Prior to version atf_84091c4_axxia_1.7, build as follows.  Note that

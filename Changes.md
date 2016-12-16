@@ -1,5 +1,9 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.26
+
+* Before disabling DSP clusters, flush the L2 cache.
+
 ## atf_84091c4_axxia_1.25
 
 * Flush the DSP cluster's L2 cache before disabling the cluster.
