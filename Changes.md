@@ -1,5 +1,21 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.29
+
+* Initial support for AXC6700 power management.
+
+## atf_84091c4_axxia_1.28
+
+* Update the commit log -- no code changes.
+
+## atf_84091c4_axxia_1.27
+
+* If the last DDR retention reset was caused by timer 7, set bit 1 in
+  the pscratch register.
+* Fix compiler warnings when building with GCC 6.
+* Don't reset the ELM trace buffer during DDR retention resets.
+* Correct the peripheral clock speed calculation.
+
 ## atf_84091c4_axxia_1.26
 
 * Before disabling DSP clusters, flush the L2 cache.
