@@ -1,5 +1,16 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.31
+
+* Add support for L2 power control.  When enabled, a cluster's L2 will
+  be powered down when all cores in the cluster are disabled.
+* Change the delay mentioned in the previous version to a cache flush.
+
+## atf_84091c4_axxia_1.30
+
+* Updated support for AXC6700 power management.  Adds a delay when
+  powering down
+
 ## atf_84091c4_axxia_1.29
 
 * Initial support for AXC6700 power management.
