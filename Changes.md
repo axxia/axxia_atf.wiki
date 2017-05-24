@@ -1,5 +1,10 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.32
+
+* Enable L1/L2 cache ecc protection.  Not tested on 6700.
+* Add new services for ccn504 for EDAC driver L3 accesses.
+
 ## atf_84091c4_axxia_1.31
 
 * Add support for L2 power control.  When enabled, a cluster's L2 will
