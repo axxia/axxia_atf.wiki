@@ -1,5 +1,10 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.33
+
+* Enable L1/L2 cache ecc correction on 6700.
+* Add EDAC suppport for 6700.
+
 ## atf_84091c4_axxia_1.32
 
 * Enable L1/L2 cache ecc protection.  Not tested on 6700.
