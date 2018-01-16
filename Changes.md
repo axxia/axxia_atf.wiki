@@ -1,5 +1,11 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.34
+
+* Enable cache protection for 5600.
+* Support the new B0 version of 6700.  Note that from this version on,
+  unfused A0 parts are not supported.
+
 ## atf_84091c4_axxia_1.33
 
 * Enable L1/L2 cache ecc correction on 6700.
