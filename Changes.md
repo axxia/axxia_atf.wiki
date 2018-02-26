@@ -1,5 +1,9 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.36
+
+* Support unfused 6700 parts.
+
 ## atf_84091c4_axxia_1.35
 
 * Add a patch for CVE-2017-5715 (Spectre/Meltdown) on 5600.
