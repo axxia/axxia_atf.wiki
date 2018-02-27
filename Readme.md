@@ -41,6 +41,10 @@ Add 'PLAT=axxia USE_COHERENT_MEM=0 CRASH_REPORTING=1', and optionally,
 'DEBUG=1' to the make command line.  If 'DEBUG=1' is added, there will
 be more output on the console, and more assertions in the code.
 
+To include the work-around for CVE_2017_5715 (variant 2 of
+spectre/meltdown), add WORKAROUND_CVE_2017_5715=1.  See
+ARM-Trusted-Firmware-Security-Advisory-TFV-6 for details.
+
 ```text
 $ make PLAT=axxia USE_COHERENT_MEM=0 CRASH_REPORTING=1 bl31
 ```
