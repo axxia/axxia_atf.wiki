@@ -1,5 +1,9 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.37
+
+* Enable PMU register access from EL0.
+
 ## atf_84091c4_axxia_1.36
 
 * Support unfused 6700 parts.
