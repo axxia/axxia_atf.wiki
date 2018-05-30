@@ -1,5 +1,14 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.38
+
+* Allow non-secure access to the CCN registers.  This is required, for
+  example, to implement some work arounds.
+* Add work around for CVE-2018-3639 (Spectre Variant 4).  This should
+  only be enabled when building for Axxia 5600.  Include
+  WORKAROUND_CVE_2018_3639=1 on the make command line to enable the
+  work around and WORKAROUND_CVE_2018_3639=0 to disable it.
+
 ## atf_84091c4_axxia_1.37
 
 * Enable PMU register access from EL0.
