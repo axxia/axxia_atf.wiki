@@ -1,5 +1,10 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.39
+
+* Clean up klocwork issues, Critical and Error only, and only in code
+  added to support Axxia.
+
 ## atf_84091c4_axxia_1.38
 
 * Allow non-secure access to the CCN registers.  This is required, for
