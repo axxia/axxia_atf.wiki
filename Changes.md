@@ -1,5 +1,16 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.41
+
+* Support the GNU binutils 2.31 and GCC 8.2.
+
+## atf_84091c4_axxia_1.40
+
+* Updates for the latest ARM CVEs.  These include CVE-2017-7564,
+  CVE-2017-7563, CVE-2017-15031, and CVE-2018-19440.  Each is optional
+  at compile time; see Readme.md for details.
+* Implement the SMC v1.1 calling convention.
+
 ## atf_84091c4_axxia_1.39
 
 * Clean up klocwork issues, Critical and Error only, and only in code

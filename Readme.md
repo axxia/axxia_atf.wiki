@@ -41,9 +41,41 @@ Add 'PLAT=axxia USE_COHERENT_MEM=0 CRASH_REPORTING=1', and optionally,
 'DEBUG=1' to the make command line.  If 'DEBUG=1' is added, there will
 be more output on the console, and more assertions in the code.
 
-To include the work-around for CVE_2017_5715 (variant 2 of
-spectre/meltdown), add WORKAROUND_CVE_2017_5715=1.  See
-ARM-Trusted-Firmware-Security-Advisory-TFV-6 for details.
+A number of CVE work arounds are available.  Details are available on
+the ARM website.  By defaults all CVEs are enabled.  Some do not apply
+to all cores, and some that apply may not be necessary.
+
+None of the CVEs are applicable to the A53 (6700/XLF).  Here are the
+available CVE work arounds, to disable them add
+WORKAROUND_CVE_<date>_<number>=0; to enable change =0 to =1.  All CVEs
+are disabled by default.
+
+WORKAROUND_CVE_2017_5715 (available from atf_84091c4_axxia_1.35 on)
+    -- Internal Commits --
+    5c30cf5 "Work around for CVE-2017-5715 on Axxia"
+    be6a829 "Change the Default State of WORKAROUND_CVE_2017_5715"
+
+WORKAROUND_CVE_2018_3639 (avaialble from atf_84091c4_axxia_1.38 on)
+    -- Internal Commits --
+    f5c3e5b "Work around for CVE-2018-3639 on Axxia"
+    69fdca2 "Change the Default State of WORKAROUND_CVE_2018_3639"
+
+WORKAROUND_CVE_2017_7564 (available from atf_84091c4_axxia_1.40 on)
+    -- Internal Commit --
+    1957fc1 "Advisory TFV 2 to CVE-2017-7564"
+
+WORKAROUND_CVE_2017_7563 (available from atf_84091c4_axxia_1.40 on)
+    -- Internal Commit --
+    96e86c6 "Advisory TFV 3 to CVE-2017-7563"
+
+WORKAROUND_CVE_2017_15031 (available from atf_84091c4_axxia_1.40 on)
+CTX_INCLUDE_AARCH32_REGS (available from atf_84091c4_axxia_1.40 on)
+    -- Internal Commit --
+    4654b4d "Advisory TFV 5 to CVE-2017-15031"
+
+Note that CTX_INCLUDE_AARCH32_REGS should be set to 1 if using
+aarch32. As aarch32 is not suppported by the Axxia ATF port, there
+should be no reason to set this.
 
 ```text
 $ make PLAT=axxia USE_COHERENT_MEM=0 CRASH_REPORTING=1 bl31
