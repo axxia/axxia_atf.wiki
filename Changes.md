@@ -1,5 +1,9 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.42
+
+* Update the CVE based on ARM recommendation.
+
 ## atf_84091c4_axxia_1.41
 
 * Support the GNU binutils 2.31 and GCC 8.2.
