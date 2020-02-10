@@ -1,5 +1,9 @@
 # ARM Trusted Firmware: Changes for Axxia
 
+## atf_84091c4_axxia_1.43
+
+* Disable the Secure Cycle Counter.
+
 ## atf_84091c4_axxia_1.42
 
 * Update the CVE based on ARM recommendation.
